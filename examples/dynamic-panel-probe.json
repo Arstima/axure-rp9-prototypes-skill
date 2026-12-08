@@ -1,0 +1,1712 @@
+{
+ "language": "rp/1",
+ "target": 9,
+ "name": "Dynamic-panel probe (generic)",
+ "domain": "mobile",
+ "theme": "mobile-hifi",
+ "palette": {
+  "brand": "#2563EB",
+  "bg": "#F7F6F2",
+  "ink": "#1B1B18",
+  "muted": "#6E6A63",
+  "line": "#E4DED2",
+  "gold": "#B98A2F",
+  "brandsoft": "#DBEAFE"
+ },
+ "pages": [
+  {
+   "id": "p_ban",
+   "name": "Banner probe",
+   "device": "iphone-17",
+   "tabBar": false,
+   "root": {
+    "type": "phone-shell",
+    "id": "shell_p_ban",
+    "title": "Banner probe",
+    "subtitle": "BANNER · arrows + dots (auto-cycle is added after the build)",
+    "gap": 12,
+    "children": [
+     {
+      "w": "fill",
+      "h": "hug",
+      "text": "BANNER probe",
+      "type": "label",
+      "id": "pb_t",
+      "fontSize": 11,
+      "color": "$brand",
+      "fontWeight": 600
+     },
+     {
+      "w": "fill",
+      "h": 160,
+      "type": "dynamic-panel",
+      "id": "ban",
+      "states": [
+       {
+        "id": "s1",
+        "root": {
+         "w": "fill",
+         "h": 160,
+         "type": "box",
+         "id": "ban_s1_root",
+         "layout": "column",
+         "gap": 6,
+         "padding": 0,
+         "children": [
+          {
+           "w": 370,
+           "h": 132,
+           "type": "box",
+           "id": "ban_s1_stack",
+           "layout": "stack",
+           "children": [
+            {
+             "w": 370,
+             "h": 132,
+             "type": "box",
+             "id": "ban_s1_img",
+             "fill": "#2563EB",
+             "radius": 20
+            },
+            {
+             "w": 28,
+             "h": 28,
+             "type": "box",
+             "id": "ban_s1_prev",
+             "x": 8,
+             "y": 52,
+             "radius": 999,
+             "fill": "#FFFFFF",
+             "layout": "column",
+             "align": "center",
+             "justify": "center",
+             "onClick": [
+              {
+               "state": "ban.s3"
+              }
+             ],
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "‹",
+               "type": "label",
+               "id": "ban_s1_prev_t",
+               "fontSize": 18,
+               "color": "$ink",
+               "align": "center",
+               "onClick": [
+                {
+                 "state": "ban.s3"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "w": 28,
+             "h": 28,
+             "type": "box",
+             "id": "ban_s1_next",
+             "x": 334,
+             "y": 52,
+             "radius": 999,
+             "fill": "#FFFFFF",
+             "layout": "column",
+             "align": "center",
+             "justify": "center",
+             "onClick": [
+              {
+               "state": "ban.s2"
+              }
+             ],
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "›",
+               "type": "label",
+               "id": "ban_s1_next_t",
+               "fontSize": 18,
+               "color": "$ink",
+               "align": "center",
+               "onClick": [
+                {
+                 "state": "ban.s2"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "w": 44,
+             "h": 8,
+             "type": "box",
+             "id": "ban_s1_dots",
+             "x": 163,
+             "y": 114,
+             "layout": "row",
+             "gap": 6,
+             "children": [
+              {
+               "w": 16,
+               "h": 8,
+               "type": "box",
+               "id": "ban_s1_dot1",
+               "radius": 999,
+               "fill": "#FFFFFF",
+               "onClick": [
+                {
+                 "state": "ban.s1"
+                }
+               ]
+              },
+              {
+               "w": 8,
+               "h": 8,
+               "type": "box",
+               "id": "ban_s1_dot2",
+               "radius": 999,
+               "fill": "#C9C2B2",
+               "onClick": [
+                {
+                 "state": "ban.s2"
+                }
+               ]
+              },
+              {
+               "w": 8,
+               "h": 8,
+               "type": "box",
+               "id": "ban_s1_dot3",
+               "radius": 999,
+               "fill": "#C9C2B2",
+               "onClick": [
+                {
+                 "state": "ban.s3"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "w": "fill",
+           "h": "hug",
+           "text": "Sample headphones · $99",
+           "type": "label",
+           "id": "ban_s1_cap",
+           "fontSize": 15,
+           "color": "$ink",
+           "fontWeight": 600
+          }
+         ]
+        }
+       },
+       {
+        "id": "s2",
+        "root": {
+         "w": "fill",
+         "h": 160,
+         "type": "box",
+         "id": "ban_s2_root",
+         "layout": "column",
+         "gap": 6,
+         "padding": 0,
+         "children": [
+          {
+           "w": 370,
+           "h": 132,
+           "type": "box",
+           "id": "ban_s2_stack",
+           "layout": "stack",
+           "children": [
+            {
+             "w": 370,
+             "h": 132,
+             "type": "box",
+             "id": "ban_s2_img",
+             "fill": "#7C3AED",
+             "radius": 20
+            },
+            {
+             "w": 28,
+             "h": 28,
+             "type": "box",
+             "id": "ban_s2_prev",
+             "x": 8,
+             "y": 52,
+             "radius": 999,
+             "fill": "#FFFFFF",
+             "layout": "column",
+             "align": "center",
+             "justify": "center",
+             "onClick": [
+              {
+               "state": "ban.s1"
+              }
+             ],
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "‹",
+               "type": "label",
+               "id": "ban_s2_prev_t",
+               "fontSize": 18,
+               "color": "$ink",
+               "align": "center",
+               "onClick": [
+                {
+                 "state": "ban.s1"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "w": 28,
+             "h": 28,
+             "type": "box",
+             "id": "ban_s2_next",
+             "x": 334,
+             "y": 52,
+             "radius": 999,
+             "fill": "#FFFFFF",
+             "layout": "column",
+             "align": "center",
+             "justify": "center",
+             "onClick": [
+              {
+               "state": "ban.s3"
+              }
+             ],
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "›",
+               "type": "label",
+               "id": "ban_s2_next_t",
+               "fontSize": 18,
+               "color": "$ink",
+               "align": "center",
+               "onClick": [
+                {
+                 "state": "ban.s3"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "w": 44,
+             "h": 8,
+             "type": "box",
+             "id": "ban_s2_dots",
+             "x": 163,
+             "y": 114,
+             "layout": "row",
+             "gap": 6,
+             "children": [
+              {
+               "w": 8,
+               "h": 8,
+               "type": "box",
+               "id": "ban_s2_dot1",
+               "radius": 999,
+               "fill": "#C9C2B2",
+               "onClick": [
+                {
+                 "state": "ban.s1"
+                }
+               ]
+              },
+              {
+               "w": 16,
+               "h": 8,
+               "type": "box",
+               "id": "ban_s2_dot2",
+               "radius": 999,
+               "fill": "#FFFFFF",
+               "onClick": [
+                {
+                 "state": "ban.s2"
+                }
+               ]
+              },
+              {
+               "w": 8,
+               "h": 8,
+               "type": "box",
+               "id": "ban_s2_dot3",
+               "radius": 999,
+               "fill": "#C9C2B2",
+               "onClick": [
+                {
+                 "state": "ban.s3"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "w": "fill",
+           "h": "hug",
+           "text": "Sample bicycle · $480",
+           "type": "label",
+           "id": "ban_s2_cap",
+           "fontSize": 15,
+           "color": "$ink",
+           "fontWeight": 600
+          }
+         ]
+        }
+       },
+       {
+        "id": "s3",
+        "root": {
+         "w": "fill",
+         "h": 160,
+         "type": "box",
+         "id": "ban_s3_root",
+         "layout": "column",
+         "gap": 6,
+         "padding": 0,
+         "children": [
+          {
+           "w": 370,
+           "h": 132,
+           "type": "box",
+           "id": "ban_s3_stack",
+           "layout": "stack",
+           "children": [
+            {
+             "w": 370,
+             "h": 132,
+             "type": "box",
+             "id": "ban_s3_img",
+             "fill": "#059669",
+             "radius": 20
+            },
+            {
+             "w": 28,
+             "h": 28,
+             "type": "box",
+             "id": "ban_s3_prev",
+             "x": 8,
+             "y": 52,
+             "radius": 999,
+             "fill": "#FFFFFF",
+             "layout": "column",
+             "align": "center",
+             "justify": "center",
+             "onClick": [
+              {
+               "state": "ban.s2"
+              }
+             ],
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "‹",
+               "type": "label",
+               "id": "ban_s3_prev_t",
+               "fontSize": 18,
+               "color": "$ink",
+               "align": "center",
+               "onClick": [
+                {
+                 "state": "ban.s2"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "w": 28,
+             "h": 28,
+             "type": "box",
+             "id": "ban_s3_next",
+             "x": 334,
+             "y": 52,
+             "radius": 999,
+             "fill": "#FFFFFF",
+             "layout": "column",
+             "align": "center",
+             "justify": "center",
+             "onClick": [
+              {
+               "state": "ban.s1"
+              }
+             ],
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "›",
+               "type": "label",
+               "id": "ban_s3_next_t",
+               "fontSize": 18,
+               "color": "$ink",
+               "align": "center",
+               "onClick": [
+                {
+                 "state": "ban.s1"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "w": 44,
+             "h": 8,
+             "type": "box",
+             "id": "ban_s3_dots",
+             "x": 163,
+             "y": 114,
+             "layout": "row",
+             "gap": 6,
+             "children": [
+              {
+               "w": 8,
+               "h": 8,
+               "type": "box",
+               "id": "ban_s3_dot1",
+               "radius": 999,
+               "fill": "#C9C2B2",
+               "onClick": [
+                {
+                 "state": "ban.s1"
+                }
+               ]
+              },
+              {
+               "w": 8,
+               "h": 8,
+               "type": "box",
+               "id": "ban_s3_dot2",
+               "radius": 999,
+               "fill": "#C9C2B2",
+               "onClick": [
+                {
+                 "state": "ban.s2"
+                }
+               ]
+              },
+              {
+               "w": 16,
+               "h": 8,
+               "type": "box",
+               "id": "ban_s3_dot3",
+               "radius": 999,
+               "fill": "#FFFFFF",
+               "onClick": [
+                {
+                 "state": "ban.s3"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "w": "fill",
+           "h": "hug",
+           "text": "Sample keyboard · $199",
+           "type": "label",
+           "id": "ban_s3_cap",
+           "fontSize": 15,
+           "color": "$ink",
+           "fontWeight": 600
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "w": "fill",
+      "h": "hug",
+      "text": "Tap ‹ › or a dot to switch · auto-cycle is added with add-interaction after the build",
+      "type": "label",
+      "id": "pb_note",
+      "fontSize": 12,
+      "color": "$muted"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p_feed",
+   "name": "Feed probe",
+   "device": "iphone-17",
+   "tabBar": false,
+   "root": {
+    "type": "phone-shell",
+    "id": "shell_p_feed",
+    "title": "Feed probe",
+    "subtitle": "FEED · long 2-col grid in a scrolling panel",
+    "gap": 12,
+    "children": [
+     {
+      "w": "fill",
+      "h": "hug",
+      "text": "FEED scroll probe · 8 items, 4 rows, panel shows about 1 row",
+      "type": "label",
+      "id": "pf_t",
+      "fontSize": 11,
+      "color": "$brand",
+      "fontWeight": 600
+     },
+     {
+      "w": "fill",
+      "h": 300,
+      "type": "dynamic-panel",
+      "id": "feed",
+      "states": [
+       {
+        "id": "peek",
+        "root": {
+         "w": "fill",
+         "h": 300,
+         "type": "box",
+         "id": "feed_peek",
+         "layout": "column",
+         "gap": 12,
+         "padding": 0,
+         "children": [
+          {
+           "w": "fill",
+           "h": "hug",
+           "type": "box",
+           "id": "pf_gridrow1",
+           "layout": "row",
+           "gap": 12,
+           "padding": 0,
+           "children": [
+            {
+             "w": "fill",
+             "h": "hug",
+             "type": "box",
+             "id": "pf_col1",
+             "layout": "column",
+             "gap": 0,
+             "padding": 0,
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "type": "box",
+               "id": "pf_card1",
+               "layout": "column",
+               "gap": 8,
+               "padding": 0,
+               "children": [
+                {
+                 "w": 175,
+                 "h": 160,
+                 "type": "box",
+                 "id": "pf_img1",
+                 "fill": "#DBEAFE",
+                 "radius": 12
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "text": "Sample headphones",
+                 "type": "label",
+                 "id": "pf_t1",
+                 "fontSize": 15,
+                 "color": "$ink",
+                 "fontWeight": 600
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "type": "box",
+                 "id": "pf_pr1",
+                 "layout": "row",
+                 "gap": 8,
+                 "padding": 0,
+                 "children": [
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "$99",
+                   "type": "label",
+                   "id": "pf_p1",
+                   "fontSize": 14,
+                   "color": "$brand",
+                   "fontWeight": 700
+                  },
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "Like new",
+                   "type": "label",
+                   "id": "pf_c1",
+                   "fontSize": 12,
+                   "color": "$muted"
+                  }
+                 ]
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "type": "box",
+                 "id": "pf_sl1",
+                 "layout": "row",
+                 "gap": 8,
+                 "padding": 0,
+                 "children": [
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "Seller A · 1h ago",
+                   "type": "label",
+                   "id": "pf_s1",
+                   "fontSize": 12,
+                   "color": "$muted"
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "w": "fill",
+             "h": "hug",
+             "type": "box",
+             "id": "pf_col2",
+             "layout": "column",
+             "gap": 0,
+             "padding": 0,
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "type": "box",
+               "id": "pf_card2",
+               "layout": "column",
+               "gap": 8,
+               "padding": 0,
+               "children": [
+                {
+                 "w": 175,
+                 "h": 160,
+                 "type": "box",
+                 "id": "pf_img2",
+                 "fill": "#EDE9FE",
+                 "radius": 12
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "text": "Sample textbook",
+                 "type": "label",
+                 "id": "pf_t2",
+                 "fontSize": 15,
+                 "color": "$ink",
+                 "fontWeight": 600
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "type": "box",
+                 "id": "pf_pr2",
+                 "layout": "row",
+                 "gap": 8,
+                 "padding": 0,
+                 "children": [
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "$15",
+                   "type": "label",
+                   "id": "pf_p2",
+                   "fontSize": 14,
+                   "color": "$brand",
+                   "fontWeight": 700
+                  },
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "Good",
+                   "type": "label",
+                   "id": "pf_c2",
+                   "fontSize": 12,
+                   "color": "$muted"
+                  }
+                 ]
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "type": "box",
+                 "id": "pf_sl2",
+                 "layout": "row",
+                 "gap": 8,
+                 "padding": 0,
+                 "children": [
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "Seller B · 3h ago",
+                   "type": "label",
+                   "id": "pf_s2",
+                   "fontSize": 12,
+                   "color": "$muted"
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "id": "all",
+        "root": {
+         "w": "fill",
+         "h": 300,
+         "type": "box",
+         "id": "feed_all",
+         "layout": "column",
+         "gap": 12,
+         "padding": 0,
+         "children": [
+          {
+           "w": "fill",
+           "h": "hug",
+           "type": "box",
+           "id": "pf_gridrow1",
+           "layout": "row",
+           "gap": 12,
+           "padding": 0,
+           "children": [
+            {
+             "w": "fill",
+             "h": "hug",
+             "type": "box",
+             "id": "pf_col1",
+             "layout": "column",
+             "gap": 0,
+             "padding": 0,
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "type": "box",
+               "id": "pf_card1",
+               "layout": "column",
+               "gap": 8,
+               "padding": 0,
+               "children": [
+                {
+                 "w": 175,
+                 "h": 160,
+                 "type": "box",
+                 "id": "pf_img1",
+                 "fill": "#DBEAFE",
+                 "radius": 12
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "text": "Sample headphones",
+                 "type": "label",
+                 "id": "pf_t1",
+                 "fontSize": 15,
+                 "color": "$ink",
+                 "fontWeight": 600
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "type": "box",
+                 "id": "pf_pr1",
+                 "layout": "row",
+                 "gap": 8,
+                 "padding": 0,
+                 "children": [
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "$99",
+                   "type": "label",
+                   "id": "pf_p1",
+                   "fontSize": 14,
+                   "color": "$brand",
+                   "fontWeight": 700
+                  },
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "Like new",
+                   "type": "label",
+                   "id": "pf_c1",
+                   "fontSize": 12,
+                   "color": "$muted"
+                  }
+                 ]
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "type": "box",
+                 "id": "pf_sl1",
+                 "layout": "row",
+                 "gap": 8,
+                 "padding": 0,
+                 "children": [
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "Seller A · 1h ago",
+                   "type": "label",
+                   "id": "pf_s1",
+                   "fontSize": 12,
+                   "color": "$muted"
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "w": "fill",
+             "h": "hug",
+             "type": "box",
+             "id": "pf_col2",
+             "layout": "column",
+             "gap": 0,
+             "padding": 0,
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "type": "box",
+               "id": "pf_card2",
+               "layout": "column",
+               "gap": 8,
+               "padding": 0,
+               "children": [
+                {
+                 "w": 175,
+                 "h": 160,
+                 "type": "box",
+                 "id": "pf_img2",
+                 "fill": "#EDE9FE",
+                 "radius": 12
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "text": "Sample textbook",
+                 "type": "label",
+                 "id": "pf_t2",
+                 "fontSize": 15,
+                 "color": "$ink",
+                 "fontWeight": 600
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "type": "box",
+                 "id": "pf_pr2",
+                 "layout": "row",
+                 "gap": 8,
+                 "padding": 0,
+                 "children": [
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "$15",
+                   "type": "label",
+                   "id": "pf_p2",
+                   "fontSize": 14,
+                   "color": "$brand",
+                   "fontWeight": 700
+                  },
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "Good",
+                   "type": "label",
+                   "id": "pf_c2",
+                   "fontSize": 12,
+                   "color": "$muted"
+                  }
+                 ]
+                },
+                {
+                 "w": "fill",
+                 "h": "hug",
+                 "type": "box",
+                 "id": "pf_sl2",
+                 "layout": "row",
+                 "gap": 8,
+                 "padding": 0,
+                 "children": [
+                  {
+                   "w": "fill",
+                   "h": "hug",
+                   "text": "Seller B · 3h ago",
+                   "type": "label",
+                   "id": "pf_s2",
+                   "fontSize": 12,
+                   "color": "$muted"
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "w": "fill",
+      "h": 44,
+      "type": "box",
+      "id": "pf_more",
+      "radius": 12,
+      "fill": "$brandsoft",
+      "layout": "row",
+      "align": "center",
+      "justify": "center",
+      "onClick": [
+       {
+        "state": "feed.all"
+       }
+      ],
+      "children": [
+       {
+        "w": "fill",
+        "h": "hug",
+        "text": "View all 8 items",
+        "type": "label",
+        "id": "pf_more_t",
+        "fontSize": 14,
+        "color": "$ink",
+        "align": "center"
+       }
+      ]
+     },
+     {
+      "w": "fill",
+      "h": "hug",
+      "text": "Tap the button to switch to the 4-row state; the panel should scroll",
+      "type": "label",
+      "id": "pf_note",
+      "fontSize": 12,
+      "color": "$muted"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p_login",
+   "name": "Login probe",
+   "device": "iphone-17",
+   "tabBar": false,
+   "root": {
+    "type": "phone-shell",
+    "id": "shell_p_login",
+    "title": "Login probe",
+    "subtitle": "LOGIN TAB · set-selected + show matching form",
+    "gap": 12,
+    "children": [
+     {
+      "w": "fill",
+      "h": "hug",
+      "text": "LOGIN TAB probe (tab selected look + matching form per state)",
+      "type": "label",
+      "id": "pl_t",
+      "fontSize": 11,
+      "color": "$brand",
+      "fontWeight": 600
+     },
+     {
+      "w": "fill",
+      "h": 300,
+      "type": "dynamic-panel",
+      "id": "ltabs",
+      "states": [
+       {
+        "id": "pwd",
+        "root": {
+         "w": "fill",
+         "h": 300,
+         "type": "box",
+         "id": "lt_pwd",
+         "layout": "column",
+         "gap": 12,
+         "padding": 0,
+         "children": [
+          {
+           "w": "fill",
+           "h": "hug",
+           "type": "box",
+           "id": "lt_tabs_pwd",
+           "layout": "row",
+           "gap": 8,
+           "padding": 0,
+           "children": [
+            {
+             "w": "fill",
+             "h": 44,
+             "type": "box",
+             "id": "lt_tab_pwd_a",
+             "radius": 12,
+             "fill": "$brand",
+             "layout": "row",
+             "align": "center",
+             "justify": "center",
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "Password sign-in",
+               "type": "label",
+               "id": "lt_tab_pwd_a_t",
+               "fontSize": 16,
+               "color": "#FFFFFF",
+               "fontWeight": 700,
+               "align": "center"
+              }
+             ]
+            },
+            {
+             "w": "fill",
+             "h": 44,
+             "type": "box",
+             "id": "lt_tab_code_a",
+             "radius": 12,
+             "fill": "$surface",
+             "layout": "row",
+             "align": "center",
+             "justify": "center",
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "Code sign-in",
+               "type": "label",
+               "id": "lt_tab_code_a_t",
+               "fontSize": 16,
+               "color": "$ink",
+               "fontWeight": 400,
+               "align": "center",
+               "onClick": [
+                {
+                 "state": "ltabs.code"
+                }
+               ]
+              }
+             ],
+             "onClick": [
+              {
+               "state": "ltabs.code"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "w": "fill",
+           "h": "hug",
+           "text": "Student ID",
+           "type": "label",
+           "id": "lt_acc_l",
+           "fontSize": 12,
+           "color": "$muted"
+          },
+          {
+           "w": "fill",
+           "h": 52,
+           "type": "input",
+           "id": "lt_inp_acc",
+           "value": "",
+           "placeholder": "Enter student ID",
+           "radius": 0,
+           "fill": "$bg",
+           "fontSize": 16,
+           "textPaddingX": 0
+          },
+          {
+           "w": "fill",
+           "h": "hug",
+           "text": "Password",
+           "type": "label",
+           "id": "lt_pw_l",
+           "fontSize": 12,
+           "color": "$muted"
+          },
+          {
+           "w": "fill",
+           "h": 52,
+           "type": "input",
+           "id": "lt_inp_pw",
+           "value": "",
+           "placeholder": "Enter password",
+           "radius": 0,
+           "fill": "$bg",
+           "fontSize": 16,
+           "textPaddingX": 0
+          },
+          {
+           "w": "fill",
+           "h": 52,
+           "type": "box",
+           "id": "lt_btn_pwd",
+           "radius": 12,
+           "fill": "$ink",
+           "layout": "row",
+           "gap": 8,
+           "padding": 0,
+           "align": "center",
+           "justify": "center",
+           "onClick": [
+            {
+             "type": "set-text",
+             "target": {
+              "ref": "login_status"
+             },
+             "text": "Sign-in tapped (password)"
+            }
+           ],
+           "children": [
+            {
+             "w": "fill",
+             "h": "hug",
+             "text": "Sign in",
+             "type": "label",
+             "id": "lt_btn_pwd_t",
+             "fontSize": 16,
+             "color": "#FFFFFF",
+             "fontWeight": 600,
+             "align": "center"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "id": "code",
+        "root": {
+         "w": "fill",
+         "h": 300,
+         "type": "box",
+         "id": "lt_code",
+         "layout": "column",
+         "gap": 12,
+         "padding": 0,
+         "children": [
+          {
+           "w": "fill",
+           "h": "hug",
+           "type": "box",
+           "id": "lt_tabs_code",
+           "layout": "row",
+           "gap": 8,
+           "padding": 0,
+           "children": [
+            {
+             "w": "fill",
+             "h": 44,
+             "type": "box",
+             "id": "lt_tab_pwd_b",
+             "radius": 12,
+             "fill": "$surface",
+             "layout": "row",
+             "align": "center",
+             "justify": "center",
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "Password sign-in",
+               "type": "label",
+               "id": "lt_tab_pwd_b_t",
+               "fontSize": 16,
+               "color": "$ink",
+               "fontWeight": 400,
+               "align": "center",
+               "onClick": [
+                {
+                 "state": "ltabs.pwd"
+                }
+               ]
+              }
+             ],
+             "onClick": [
+              {
+               "state": "ltabs.pwd"
+              }
+             ]
+            },
+            {
+             "w": "fill",
+             "h": 44,
+             "type": "box",
+             "id": "lt_tab_code_b",
+             "radius": 12,
+             "fill": "$brand",
+             "layout": "row",
+             "align": "center",
+             "justify": "center",
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "Code sign-in",
+               "type": "label",
+               "id": "lt_tab_code_b_t",
+               "fontSize": 16,
+               "color": "#FFFFFF",
+               "fontWeight": 700,
+               "align": "center"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "w": "fill",
+           "h": "hug",
+           "text": "Phone number",
+           "type": "label",
+           "id": "lt_ph_l",
+           "fontSize": 12,
+           "color": "$muted"
+          },
+          {
+           "w": "fill",
+           "h": 52,
+           "type": "input",
+           "id": "lt_inp_ph",
+           "value": "",
+           "placeholder": "Enter phone number",
+           "radius": 0,
+           "fill": "$bg",
+           "fontSize": 16,
+           "textPaddingX": 0
+          },
+          {
+           "w": "fill",
+           "h": "hug",
+           "text": "Verification code",
+           "type": "label",
+           "id": "lt_cd_l",
+           "fontSize": 12,
+           "color": "$muted"
+          },
+          {
+           "w": "fill",
+           "h": "hug",
+           "type": "box",
+           "id": "lt_code_row",
+           "layout": "row",
+           "gap": 8,
+           "padding": 0,
+           "children": [
+            {
+             "w": "fill",
+             "h": 52,
+             "type": "input",
+             "id": "lt_inp_cd",
+             "value": "",
+             "placeholder": "Enter code",
+             "radius": 0,
+             "fill": "$bg",
+             "fontSize": 16,
+             "textPaddingX": 0
+            },
+            {
+             "w": 120,
+             "h": 52,
+             "type": "box",
+             "id": "lt_send",
+             "radius": 12,
+             "fill": "$brand",
+             "layout": "row",
+             "align": "center",
+             "justify": "center",
+             "onClick": [
+              {
+               "type": "set-text",
+               "target": {
+                "ref": "login_status"
+               },
+               "text": "Code sent"
+              }
+             ],
+             "children": [
+              {
+               "w": "fill",
+               "h": "hug",
+               "text": "Send code",
+               "type": "label",
+               "id": "lt_send_t",
+               "fontSize": 14,
+               "color": "#FFFFFF",
+               "align": "center"
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "w": "fill",
+           "h": 52,
+           "type": "box",
+           "id": "lt_btn_code",
+           "radius": 12,
+           "fill": "$ink",
+           "layout": "row",
+           "gap": 8,
+           "padding": 0,
+           "align": "center",
+           "justify": "center",
+           "onClick": [
+            {
+             "type": "set-text",
+             "target": {
+              "ref": "login_status"
+             },
+             "text": "Sign-in tapped (code)"
+            }
+           ],
+           "children": [
+            {
+             "w": "fill",
+             "h": "hug",
+             "text": "Sign in",
+             "type": "label",
+             "id": "lt_btn_code_t",
+             "fontSize": 16,
+             "color": "#FFFFFF",
+             "fontWeight": 600,
+             "align": "center"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "w": "fill",
+      "h": "hug",
+      "text": "No action yet",
+      "type": "label",
+      "id": "login_status",
+      "fontSize": 12,
+      "color": "$muted"
+     }
+    ]
+   }
+  },
+  {
+   "id": "p_misc",
+   "name": "Misc probe",
+   "device": "iphone-17",
+   "tabBar": false,
+   "root": {
+    "type": "phone-shell",
+    "id": "shell_p_misc",
+    "title": "Misc probe",
+    "subtitle": "LIKE / TOAST / filters",
+    "gap": 12,
+    "children": [
+     {
+      "w": "fill",
+      "h": "hug",
+      "text": "Misc probe",
+      "type": "label",
+      "id": "pm_t",
+      "fontSize": 11,
+      "color": "$brand",
+      "fontWeight": 600
+     },
+     {
+      "w": "fill",
+      "h": "hug",
+      "type": "box",
+      "id": "lk_row",
+      "layout": "row",
+      "gap": 8,
+      "padding": 0,
+      "align": "center",
+      "onClick": [
+       {
+        "type": "toggle",
+        "target": {
+         "ref": "lk_on"
+        }
+       },
+       {
+        "type": "toggle",
+        "target": {
+         "ref": "lk_off"
+        }
+       }
+      ],
+      "children": [
+       {
+        "w": 20,
+        "h": 20,
+        "type": "box",
+        "id": "lk_off",
+        "radius": 4,
+        "stroke": "$ink"
+       },
+       {
+        "w": 20,
+        "h": 20,
+        "type": "box",
+        "id": "lk_on",
+        "radius": 4,
+        "fill": "$brand",
+        "visible": false,
+        "layout": "column",
+        "align": "center",
+        "justify": "center",
+        "children": [
+         {
+          "w": 14,
+          "h": 14,
+          "type": "icon",
+          "id": "lk_check",
+          "icon": "check",
+          "color": "#FFFFFF"
+         }
+        ]
+       },
+       {
+        "w": "fill",
+        "h": "hug",
+        "text": "Save",
+        "type": "label",
+        "id": "lk_t",
+        "fontSize": 14,
+        "color": "$ink"
+       }
+      ]
+     },
+     {
+      "w": "fill",
+      "h": "hug",
+      "text": "Tap the row to switch the saved state (empty box ↔ filled box ✓)",
+      "type": "label",
+      "id": "pm_like_n",
+      "fontSize": 12,
+      "color": "$muted"
+     },
+     {
+      "w": "fill",
+      "h": 44,
+      "type": "box",
+      "id": "toast_btn",
+      "radius": 12,
+      "fill": "$brandsoft",
+      "layout": "row",
+      "align": "center",
+      "justify": "center",
+      "onClick": [
+       {
+        "type": "show",
+        "target": {
+         "ref": "toast"
+        }
+       },
+       {
+        "type": "wait",
+        "ms": 1500
+       },
+       {
+        "type": "hide",
+        "target": {
+         "ref": "toast"
+        }
+       }
+      ],
+      "children": [
+       {
+        "w": "fill",
+        "h": "hug",
+        "text": "Show message for 1.5 seconds",
+        "type": "label",
+        "id": "toast_btn_t",
+        "fontSize": 14,
+        "color": "$ink",
+        "align": "center"
+       }
+      ]
+     },
+     {
+      "w": "fill",
+      "h": "hug",
+      "type": "box",
+      "id": "toast",
+      "radius": 12,
+      "fill": "$ink",
+      "padding": 12,
+      "visible": false,
+      "layout": "row",
+      "align": "center",
+      "justify": "center",
+      "children": [
+       {
+        "w": "fill",
+        "h": "hug",
+        "text": "Saved to your collection",
+        "type": "label",
+        "id": "toast_t",
+        "fontSize": 14,
+        "color": "#FFFFFF",
+        "align": "center"
+       }
+      ]
+     },
+     {
+      "w": "fill",
+      "h": "hug",
+      "type": "box",
+      "id": "chips",
+      "layout": "row",
+      "gap": 8,
+      "padding": 0,
+      "children": [
+       {
+        "w": "fill",
+        "h": 32,
+        "type": "box",
+        "id": "chip_all",
+        "radius": 999,
+        "fill": "$brandsoft",
+        "layout": "row",
+        "align": "center",
+        "justify": "center",
+        "onClick": [
+         {
+          "type": "set-text",
+          "target": {
+           "ref": "chip_status"
+          },
+          "text": "Current filter: All"
+         }
+        ],
+        "children": [
+         {
+          "w": "fill",
+          "h": "hug",
+          "text": "All",
+          "type": "label",
+          "id": "chip_all_t",
+          "fontSize": 14,
+          "color": "$ink",
+          "align": "center"
+         }
+        ]
+       },
+       {
+        "w": "fill",
+        "h": 32,
+        "type": "box",
+        "id": "chip_tb",
+        "radius": 999,
+        "fill": "$brandsoft",
+        "layout": "row",
+        "align": "center",
+        "justify": "center",
+        "onClick": [
+         {
+          "type": "set-text",
+          "target": {
+           "ref": "chip_status"
+          },
+          "text": "Current filter: Textbooks"
+         }
+        ],
+        "children": [
+         {
+          "w": "fill",
+          "h": "hug",
+          "text": "Textbooks",
+          "type": "label",
+          "id": "chip_tb_t",
+          "fontSize": 14,
+          "color": "$ink",
+          "align": "center"
+         }
+        ]
+       },
+       {
+        "w": "fill",
+        "h": 32,
+        "type": "box",
+        "id": "chip_tech",
+        "radius": 999,
+        "fill": "$brandsoft",
+        "layout": "row",
+        "align": "center",
+        "justify": "center",
+        "onClick": [
+         {
+          "type": "set-text",
+          "target": {
+           "ref": "chip_status"
+          },
+          "text": "Current filter: Tech"
+         }
+        ],
+        "children": [
+         {
+          "w": "fill",
+          "h": "hug",
+          "text": "Tech",
+          "type": "label",
+          "id": "chip_tech_t",
+          "fontSize": 14,
+          "color": "$ink",
+          "align": "center"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "w": "fill",
+      "h": "hug",
+      "text": "Current filter: All",
+      "type": "label",
+      "id": "chip_status",
+      "fontSize": 12,
+      "color": "$muted"
+     }
+    ]
+   }
+  }
+ ]
+}

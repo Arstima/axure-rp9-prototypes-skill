@@ -1,0 +1,124 @@
+rp/1 target=9 name="通用 UI 探针" domain=mobile theme=mobile-hifi
+palette:
+  $brand = "#2563EB"
+
+var done: number = 3
+
+page #r name="1 圆角探针" device=iphone-17
+  phone-shell #shell_r title="1 圆角探针" subtitle="看圆角有没有区别" gap=12
+    label #h1 [fillxhug] "同一张卡，不同圆角" fontSize=16 fontWeight=700
+    box #r0 [fillx44] layout=column gap=0 padding=0 radius=0 fill=$surface align=center justify=center
+      label #r0t [fillxhug] "radius=0 直角" fontSize=14 align=center
+    box #r4 [fillx44] layout=column gap=0 padding=0 radius=4 fill=$surface align=center justify=center
+      label #r4t [fillxhug] "radius=4" fontSize=14 align=center
+    box #r8 [fillx44] layout=column gap=0 padding=0 radius=8 fill=$surface align=center justify=center
+      label #r8t [fillxhug] "radius=8" fontSize=14 align=center
+    box #r12 [fillx44] layout=column gap=0 padding=0 radius=12 fill=$surface align=center justify=center
+      label #r12t [fillxhug] "radius=12" fontSize=14 align=center
+    box #r16 [fillx44] layout=column gap=0 padding=0 radius=16 fill=$surface align=center justify=center
+      label #r16t [fillxhug] "radius=16" fontSize=14 align=center
+    box #r24 [fillx44] layout=column gap=0 padding=0 radius=24 fill=$surface align=center justify=center
+      label #r24t [fillxhug] "radius=24" fontSize=14 align=center
+    box #r999 [fillx44] layout=column gap=0 padding=0 radius=999 fill=$surface align=center justify=center
+      label #r999t [fillxhug] "radius=999 胶囊形" fontSize=14 align=center
+    button #r_next [fillx44] "下一页：按钮探针" variant=primary goto="btn"
+
+page #btn name="2 按钮探针" device=iphone-17
+  phone-shell #shell_btn title="2 按钮探针" subtitle="八种按钮样式" gap=12
+    label #h2 [fillxhug] "八种 variant，看颜色和样式" fontSize=16 fontWeight=700
+    button #btn_primary [fillx44] "主按钮 primary" variant=primary
+    button #btn_secondary [fillx44] "次按钮 secondary" variant=secondary
+    button #btn_outline [fillx44] "描边按钮 outline" variant=outline
+    button #btn_ghost [fillx44] "幽灵按钮 ghost" variant=ghost
+    button #btn_soft [fillx44] "柔和按钮 soft" variant=soft
+    button #btn_danger [fillx44] "危险按钮 danger" variant=danger
+    button #btn_success [fillx44] "成功按钮 success" variant=success
+    button #btn_warning [fillx44] "警告按钮 warning" variant=warning
+    button #btn_next [fillx44] "下一页：标签探针" variant=primary goto="tag"
+
+page #tag name="3 标签探针" device=iphone-17
+  phone-shell #shell_tag title="3 标签探针" subtitle="五种标签颜色" gap=12
+    label #h3 [fillxhug] "五种 tagTone，看标签颜色" fontSize=16 fontWeight=700
+    list-item #tag1 [fillxhug] tag="品牌色" tagTone="brand" title="标签 brand" subtitle="看左边标签的颜色" rightBadge="示例" rightTone="brand"
+    list-item #tag2 [fillxhug] tag="成功" tagTone="success" title="标签 success" subtitle="看左边标签的颜色" rightBadge="示例" rightTone="success"
+    list-item #tag3 [fillxhug] tag="警告" tagTone="warning" title="标签 warning" subtitle="看左边标签的颜色" rightBadge="示例" rightTone="warning"
+    list-item #tag4 [fillxhug] tag="错误" tagTone="error" title="标签 error" subtitle="看左边标签的颜色" rightBadge="示例" rightTone="error"
+    list-item #tag5 [fillxhug] tag="中性" tagTone="neutral" title="标签 neutral" subtitle="看左边标签的颜色" rightBadge="示例" rightTone="neutral"
+    button #tag_next [fillx44] "下一页：光效探针" variant=primary goto="fx"
+
+page #fx name="4 光效探针" device=iphone-17
+  phone-shell #shell_fx title="4 光效探针" subtitle="渐变 / 阴影 / 半透明 / 描边" gap=12
+    label #h4 [fillxhug] "四个光效，看哪个真有效果" fontSize=16 fontWeight=700
+    box #g1 [fillxhug] layout=column gap=8 padding=16 radius=16 gradient="135deg,#2563EB,#7C3AED"
+      label #gt [fillxhug] "渐变横幅：蓝到紫" fontSize=16 fontWeight=700 color="#FFFFFF"
+      label #gs [fillxhug] "看渐变顺不顺滑" fontSize=14 color="#FFFFFF"
+    box #s1 [fillxhug] layout=column gap=8 padding=16 radius=16 fill=$surface shadow=true
+      label #st [fillxhug] "阴影卡片 shadow=true" fontSize=14
+      label #ss [fillxhug] "看卡片下面有没有投影" fontSize=14 color=$muted
+    box #o1 [fillxhug] layout=column gap=8 padding=16 radius=16 fill=$brand opacity=0.5
+      label #ot [fillxhug] "半透明 opacity=0.5" fontSize=14 color="#FFFFFF"
+    box #b1 [fillxhug] layout=column gap=8 padding=16 radius=16 fill=$surface strokeWidth=2
+      label #bt [fillxhug] "描边 strokeWidth=2" fontSize=14
+    button #fx_next [fillx44] "下一页：文字探针" variant=primary goto="txt"
+
+page #txt name="5 文字探针" device=iphone-17
+  phone-shell #shell_txt title="5 文字探针" subtitle="字号与字重" gap=12
+    label #h5 [fillxhug] "字号、加粗、颜色" fontSize=16 fontWeight=700
+    label #t12 [fillxhug] "字号 12 小字" fontSize=12
+    label #t14 [fillxhug] "字号 14 正文" fontSize=14
+    label #t16 [fillxhug] "字号 16 小标题" fontSize=16
+    label #t20 [fillxhug] "字号 20 大标题" fontSize=20
+    label #t24 [fillxhug] "字号 24 特大标题" fontSize=24
+    label #tb [fillxhug] "加粗 700 的字" fontSize=16 fontWeight=700
+    label #tc [fillxhug] "品牌色的字" fontSize=16 color=$brand
+    label #tm [fillxhug] "灰色次要文字" fontSize=14 color=$muted
+    button #txt_next [fillx44] "下一页：组件探针" variant=primary goto="comp"
+
+page #comp name="6 组件探针" device=iphone-17
+  phone-shell #shell_comp title="示例首页" subtitle="点卡片、按钮跳详情页" gap=12
+    box #search [fillx44] layout=row gap=8 padding=12 radius=999 fill=$surface-2 align=center
+      label #search_t [fillxhug] "搜索示例：商品、分类…" fontSize=14 color=$muted
+    box #banner [fillxhug] layout=column gap=8 padding=16 radius=16 gradient="135deg,#2563EB,#7C3AED"
+      label #bt1 [fillxhug] "示例横幅" fontSize=20 fontWeight=700 color="#FFFFFF"
+      label #bt2 [fillxhug] "这是一条示例横幅" fontSize=14 color="#FFFFFF"
+      button #banner_go [fillx44] "去看看" variant=secondary goto="detail"
+    stat-row #stats [fillxhug] gap=10 items=[{"label":"今日上新","value":"128","sub":"件","color":"$brand"},{"label":"在售宝贝","value":"3,452","sub":"件","color":"$success"}]
+    label #sec1 [fillxhug] "商品卡：点卡片跳到详情页" fontSize=16 fontWeight=700
+    list-item #item1 [fillxhug] tag="九成新" tagTone="success" title="示例商品 A" subtitle="¥100 · 示例描述" rightBadge="在售" rightTone="success" goto="detail"
+    list-item #item2 [fillxhug] tag="全新" tagTone="brand" title="示例商品 B" subtitle="¥50 · 示例描述" rightBadge="已预订" rightTone="warning" goto="detail"
+    label #prog_lab [fillxhug] "示例进度 3/5（静态进度条）" fontSize=14 color=$muted
+    box #prog_bar [fillxhug] layout=row gap=0 padding=0 radius=999 fill=$surface-2
+      box #prog_fill [222x8] layout=column gap=0 padding=0 radius=999 fill=$brand
+      box #prog_track [148x8] layout=column gap=0 padding=0 radius=999 fill=$surface-2
+    button #comp_next [fillx44] "下一页：交互探针" variant=primary goto="ix"
+
+page #ix name="7 交互探针" device=iphone-17
+  phone-shell #shell_ix title="7 交互探针" subtitle="分段栏切换 / 改文字 / 显隐" gap=12
+    label #sec2 [fillxhug] "8 点分段栏切换内容（显隐模拟面板）" fontSize=16 fontWeight=700
+    box #tabs [fillxhug] layout=row gap=8 padding=0 radius=999 fill=$surface-2
+      button #tab_list [120x44] "商品列表" variant=primary
+        +onClick [{"type":"show","target":"tab_list_box"},{"type":"hide","target":"tab_mine_box"}]
+      button #tab_mine [120x44] "我的发布" variant=ghost
+        +onClick [{"type":"show","target":"tab_mine_box"},{"type":"hide","target":"tab_list_box"}]
+    box #tab_list_box [fillxhug] layout=column gap=8 padding=12 radius=12 fill=$surface
+      list-item #pitem1 [fillxhug] tag="二手" tagTone="neutral" title="列表态：示例商品 C" subtitle="¥120 · 示例描述" rightBadge="在售" rightTone="success"
+    box #tab_mine_box [fillxhug] layout=column gap=8 padding=12 radius=12 fill=$surface visible=false
+      label #pchart [fillxhug] "发布态：你已发布 3 件宝贝" fontSize=14
+    button #btn_text [fillx44] "9 点我改下面文字" variant=primary
+      +onClick [{"type":"set-text","target":"feedback","value":"点到了：按钮能改文字"}]
+    label #feedback [fillxhug] "还没点" fontSize=14 color=$muted
+    button #btn_show [fillx44] "10 点我显示提示条" variant=secondary
+      +onClick [{"type":"show","target":"tip"}]
+    label #tip [fillxhug] "提示：这条是点按钮后才出现的" fontSize=14 color=$brand visible=false
+    label #sec5 [fillxhug] "11 输入框（静态样子，不能打字）" fontSize=16 fontWeight=700
+    box #note_inp [fillx44] layout=row gap=8 padding=12 radius=8 fill=$surface align=center
+      label #note_t [fillxhug] "在这里输入点什么…" fontSize=14 color=$muted
+    button #ix_next [fillx44] "下一页：商品详情" variant=primary goto="detail"
+
+page #detail name="8 商品详情" device=iphone-17
+  phone-shell #shell_detail title="商品详情" subtitle="跳页目标页" gap=12
+    card #dcard [fillxhug] padding=16 gap=8 tag="九成新" tagTone="success" title="示例商品 A" subtitle="¥100 · 示例描述" body="这是一件示例商品，用于演示详情页。" rightBadge="在售" rightTone="success"
+    button #want [fillx44] "我想要" variant=primary
+      +onClick [{"type":"set-text","target":"want_fb","value":"已发给卖家，等他回复你"}]
+    label #want_fb [fillxhug] "还没点「我想要」" fontSize=14 color=$muted
+    button #back [fillx44] "返回组件探针" variant=ghost goto="comp"

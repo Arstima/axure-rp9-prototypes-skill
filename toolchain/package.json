@@ -1,0 +1,1 @@
+{"description":"Bundled zee-rp toolchain (v0.2.1) for building native Axure RP9 files. See the package README.md — this file exists so the toolchain can read its own version.","engines":{"node":">=18"},"name":"zee-rp","private":true,"version":"0.2.1"}

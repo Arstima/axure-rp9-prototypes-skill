@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+__pycache__/
+*.pyc
+*.log
+
+# Local config (copy config.env.example instead)
+config.env
+
+# Axure RP9 seeds are bundled in seeds/ (files from Axure's official
+# installer; refresh with: bash tools/get-rp9-seeds.sh).
+
+# Unreadable iPhone shell asset dirs from the upstream asset pack
+toolchain/assets/mobile-primitives/shells/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
